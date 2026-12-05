@@ -380,10 +380,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].product_id` | string |  |
 | `results[].subcategory` | string |  |
 | `results[].availability` | string |  |
-| `results[].reviews_count` | object |  |
+| `results[].reviews_count` | null |  |
 | `results[].unit_price_text` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.count` | integer |  |
 | `pagination.has_next` | boolean |  |
